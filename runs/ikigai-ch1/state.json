@@ -1,0 +1,175 @@
+{
+  "understand": {
+    "chapter_title": "Ikigai: The Art of Staying Young While Growing Old (dry-run fixture)",
+    "core_message": "A reason to get up each morning keeps people vital; purposeful activity beats idle retirement.",
+    "key_ideas": [
+      "ikigai = reason for being",
+      "Ogimi elders stay active"
+    ],
+    "conclusion": "Purpose over rest.",
+    "safe_facts": [
+      "Ikigai is a Japanese concept of a reason for being"
+    ],
+    "do_not_claim": [],
+    "confidence": "high"
+  },
+  "story": {
+    "title": "Kishan Kaka ka Chaak",
+    "lesson_link": "purpose keeps him alive",
+    "setting": "Rajasthan village",
+    "characters": [
+      {
+        "id": "kishan",
+        "name": "Kishan Kaka",
+        "role": "old potter",
+        "visual_bible": "75-year-old Rajasthani potter, deep-lined face, white moustache, saffron turban, off-white angarkha, red shawl, one wooden clay tool in his hand"
+      },
+      {
+        "id": "son",
+        "name": "Kishan Kaka's son",
+        "role": "worried son",
+        "visual_bible": "35-year-old Rajasthani man, short dark hair, warm brown skin, blue turban, indigo kurta, cream dhoti, kind concerned eyes"
+      }
+    ],
+    "beats": [
+      "dawn at wheel",
+      "son insists retire",
+      "city decline",
+      "return",
+      "ikigai"
+    ]
+  },
+  "plan": {
+    "title_hi": "सुबह की वजह",
+    "music_mood": "hopeful",
+    "caption_hi": "आपकी सुबह की वजह क्या है? #ikigai #books #hindi #reels #purpose",
+    "scenes": [
+      {
+        "id": 1,
+        "narration_hi": "रिटायरमेंट आराम देता है… या चुपके से हमें बूढ़ा कर देता है?",
+        "visual_en": "Dawn over a Rajput village, an old potter silhouetted at his wheel",
+        "characters": [],
+        "camera": "push_in",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      },
+      {
+        "id": 2,
+        "narration_hi": "गाँव के कुम्हार किशन काका पचहत्तर के थे, फिर भी रोज़ सूरज से पहले चाक पर बैठ जाते।",
+        "visual_en": "Kishan Kaka shaping a clay pot at dusk-pink sky, kiln smoke",
+        "characters": [
+          "kishan"
+        ],
+        "camera": "pan_right",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      },
+      {
+        "id": 3,
+        "narration_hi": "बेटे ने कहा, बाबा, अब आराम कीजिए, शहर चलिए।",
+        "visual_en": "Kishan Kaka's son in an indigo kurta and blue turban pleading with the old potter in a courtyard",
+        "characters": [
+          "kishan",
+          "son"
+        ],
+        "camera": "static_drift",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      },
+      {
+        "id": 4,
+        "narration_hi": "शहर में सब था, बस सुबह उठने की कोई वजह नहीं थी। काका खिड़की से आसमान ताकते, और मुरझाते गए।",
+        "visual_en": "Kishan Kaka gazing alone from a haveli window, muted colours",
+        "characters": [
+          "kishan"
+        ],
+        "camera": "pull_out",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      },
+      {
+        "id": 5,
+        "narration_hi": "बेटा उन्हें वापस गाँव ले आया। मिट्टी छूते ही चाक घूम उठा, और काका की आँखों में चमक लौट आई।",
+        "visual_en": "The son standing beside Kishan Kaka as he touches wet clay, the wheel spinning, golden light",
+        "characters": [
+          "kishan",
+          "son"
+        ],
+        "camera": "tilt_up",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      },
+      {
+        "id": 6,
+        "narration_hi": "ओकिनावा के लोग इसे इकिगाई कहते हैं, सुबह उठने की वजह।",
+        "visual_en": "Village of lotus ponds and sunrise, peacocks",
+        "characters": [],
+        "camera": "pan_left",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      },
+      {
+        "id": 7,
+        "narration_hi": "इकिगाई किताब कहती है, लंबी ज़िंदगी का राज़ आराम नहीं, मक़सद है। आपकी सुबह की वजह क्या है?",
+        "visual_en": "Kishan Kaka and his son smiling together at sunrise, holding a finished pot",
+        "characters": [
+          "kishan",
+          "son"
+        ],
+        "camera": "push_in",
+        "animation_prompt": "gentle sway of cloth, drifting smoke",
+        "mood": "warm"
+      }
+    ]
+  },
+  "voice": {
+    "pct": 10,
+    "files": [
+      "runs/ikigai-ch1/audio/scene_01.mp3",
+      "runs/ikigai-ch1/audio/scene_02.mp3",
+      "runs/ikigai-ch1/audio/scene_03.mp3",
+      "runs/ikigai-ch1/audio/scene_04.mp3",
+      "runs/ikigai-ch1/audio/scene_05.mp3",
+      "runs/ikigai-ch1/audio/scene_06.mp3",
+      "runs/ikigai-ch1/audio/scene_07.mp3"
+    ],
+    "audio_durs": [
+      4.55,
+      6.82,
+      3.41,
+      7.58,
+      7.58,
+      4.17,
+      6.82
+    ],
+    "scene_durs": [
+      5.1499999999999995,
+      7.42,
+      4.01,
+      8.18,
+      8.18,
+      4.77,
+      7.42
+    ],
+    "total": 45.13
+  },
+  "images": [
+    "runs/ikigai-ch1/images/scene_01.jpg",
+    "runs/ikigai-ch1/images/scene_02.jpg",
+    "runs/ikigai-ch1/images/scene_03.jpg",
+    "runs/ikigai-ch1/images/scene_04.jpg",
+    "runs/ikigai-ch1/images/scene_05.jpg",
+    "runs/ikigai-ch1/images/scene_06.jpg",
+    "runs/ikigai-ch1/images/scene_07.jpg"
+  ],
+  "clips": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "music": "runs/ikigai-ch1/audio/music.wav"
+}
