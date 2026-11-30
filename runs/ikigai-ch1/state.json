@@ -171,5 +171,14 @@
     null,
     null
   ],
-  "music": "runs/ikigai-ch1/audio/music.wav"
+  "music": "runs/ikigai-ch1/audio/music.wav",
+  "final": {
+    "video": "runs/ikigai-ch1/reel.mp4",
+    "qa": {
+      "duration": 45.13,
+      "size": "1080x1920",
+      "audio": true,
+      "problems": []
+    }
+  }
 }
